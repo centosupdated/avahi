@@ -10,7 +10,7 @@
 
 Name:             avahi
 Version:          0.6.31
-Release:          11%{?dist}
+Release:          13%{?dist}
 Summary:          Local network service discovery
 License:          LGPLv2+
 URL:              http://avahi.org
@@ -646,6 +646,12 @@ fi
 %endif
 
 %changelog
+* Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 0.6.31-13
+- Mass rebuild 2014-01-24
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 0.6.31-12
+- Mass rebuild 2013-12-27
+
 * Sat Feb 02 2013 Kalev Lember <kalevlember@gmail.com> - 0.6.31-11
 - Correct a typo in inter-subpackage deps
 
