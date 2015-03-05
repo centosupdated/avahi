@@ -10,7 +10,7 @@
 
 Name:             avahi
 Version:          0.6.31
-Release:          13%{?dist}
+Release:          14%{?dist}
 Summary:          Local network service discovery
 License:          LGPLv2+
 URL:              http://avahi.org
@@ -249,9 +249,6 @@ Mono programs that use avahi-ui.
 
 %package libs
 Summary:          Libraries for avahi run-time use
-Requires:         %{name} = %{version}-%{release}
-Conflicts:        %{name} < %{version}-%{release}
-Conflicts:        %{name} > %{version}-%{release}
 
 %description libs
 The avahi-libs package contains the libraries needed
@@ -646,6 +643,9 @@ fi
 %endif
 
 %changelog
+* Mon Dec  8 2014 Michal Sekletar <msekleta@redhat.com> - 0.6.31-14
+- remove dependency on the main package from avahi-libs (#1170681)
+
 * Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 0.6.31-13
 - Mass rebuild 2014-01-24
 
