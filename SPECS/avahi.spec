@@ -26,7 +26,7 @@
 
 Name:             avahi
 Version:          0.7
-Release:          19%{?dist}
+Release:          20%{?dist}
 Summary:          Local network service discovery
 License:          LGPLv2+
 URL:              http://avahi.org
@@ -655,6 +655,9 @@ exit 0
 
 
 %changelog
+* Tue Nov 03 2020 Michal Sekletár <msekleta@redhat.com> - 0.7-20
+- rebuild to include UI related subpackages to CodeReady Builder repo (#1879714)
+
 * Tue Oct 23 2018 Michal Sekletár <msekleta@redhat.com> - 0.7-19
 - make sure we get compiled with -fstack-protector-strong (#1624099)
 - fix issues reported by coverity (#1602449)
